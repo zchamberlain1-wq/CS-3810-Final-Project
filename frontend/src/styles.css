@@ -1,0 +1,22 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: arial, sans-serif;
+  background: #fff;
+  color: #202124;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: #1a0dab;
+}

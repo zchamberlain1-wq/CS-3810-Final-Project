@@ -1,0 +1,22 @@
+services:
+  skim:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: skim:latest
+    container_name: skim
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      DB_PATH: /app/data/skim.db
+      # Pages to index on first boot. 0 crawls every seed in the list.
+      AUTO_CRAWL_TARGET: "255"
+    volumes:
+      # Named volume keeps the SQLite database across container rebuilds.
+      - skim-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  skim-data:

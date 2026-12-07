@@ -1,0 +1,20 @@
+{
+  "name": "skim-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skim search engine backend — Express 5 + SQLite",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "crawl": "node src/crawl.js",
+    "check:relevance": "node check-relevance.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
